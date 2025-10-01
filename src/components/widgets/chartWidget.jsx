@@ -1,0 +1,1 @@
+const ChartWidget = React.lazy(() => import('./widgets/ChartWidget'))
